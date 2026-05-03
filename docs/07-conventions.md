@@ -88,37 +88,19 @@
 
 ## Commits
 
-Conventional Commits, English, imperative.
+Follow **[Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)**, English, imperative. **Only the subject line** — no body or footers (project rule). Full rules, types, examples, and breaking-change `!` form: **[`11-git-workflow.md`](./11-git-workflow.md)**.
 
-```
-<type>(<scope>): <subject>
-
-<body>
-
-<footer>
-```
-
-Types: `feat`, `fix`, `chore`, `docs`, `refactor`, `perf`, `test`, `build`, `ci`.
-
-Examples:
-
-```
-feat(editor): add wikilink autocomplete on [[ trigger
-fix(indexer): handle UTF-8 BOM in markdown files
-chore(deps): bump tauri to 2.1.1
-docs: clarify wikilink resolution algorithm
-refactor(parser): extract frontmatter into its own module
-```
-
-Scopes: `editor`, `indexer`, `parser`, `vault`, `ui`, `commands`, `db`, `graph`, `search`, `deps`, `ci`.
+**Scopes:** `editor`, `indexer`, `parser`, `vault`, `ui`, `commands`, `db`, `graph`, `search`, `deps`, `ci`.
 
 ## Branches & PRs
 
-- `main` is protected. PRs only.
-- Branch naming: `feat/short-description`, `fix/...`, `chore/...`.
-- One concern per PR. Smaller is better.
-- PR description must include: what changed, why, how to test.
-- Squash on merge.
+Canonical workflow (branch per feature or release, delete branch after merge): **[`11-git-workflow.md`](./11-git-workflow.md)**.
+
+Summary:
+
+- `main` is protected; **PRs only**.
+- One concern per PR; PR description: what changed, why, how to test.
+- Prefer **squash on merge**.
 
 ## File headers
 

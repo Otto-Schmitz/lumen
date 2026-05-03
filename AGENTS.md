@@ -27,6 +27,7 @@ Read in this order on first contact:
 | 9 | `docs/08-setup.md` | First-time setup & dev loop |
 | 10 | `docs/09-roadmap.md` | Milestones, current focus |
 | 11 | `docs/10-glossary.md` | Project-specific terms |
+| 12 | `docs/11-git-workflow.md` | Conventional Commits, branches, delete after merge |
 | — | `docs/session/session-master.md` | AI session log convention; optional read on handoff |
 
 After the first read, **load only files relevant to the current task** (see "Task routing" below).
@@ -43,6 +44,7 @@ After the first read, **load only files relevant to the current task** (see "Tas
 | Build / packaging | `08-setup.md` |
 | Anything mentioning a milestone | `09-roadmap.md` |
 | Continuing an AI thread / investigating prior agent decisions | Latest files in `docs/session/` (see `session/session-master.md`) |
+| Commits, branches, PR merge cleanup | `11-git-workflow.md` |
 
 ## Hard rules (never violate)
 

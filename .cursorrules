@@ -32,7 +32,7 @@ Tantivy for search. SQLite for metadata. CodeMirror 6 for editor. Zustand for st
 - Components stay under 200 lines; split when they grow.
 - Use Zustand for cross-component state, not prop drilling.
 - New deps require justification (license, size, maintenance).
-- Conventional Commits: `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`.
+- Conventional Commits (single line, no body/footer): see `docs/11-git-workflow.md`.
 
 ## Where things go
 

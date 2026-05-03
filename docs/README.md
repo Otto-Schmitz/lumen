@@ -14,6 +14,7 @@
 | 08 | [`08-setup.md`](./08-setup.md) | Dev environment |
 | 09 | [`09-roadmap.md`](./09-roadmap.md) | Milestones |
 | 10 | [`10-glossary.md`](./10-glossary.md) | Terms |
+| 11 | [`11-git-workflow.md`](./11-git-workflow.md) | Commits (Conventional), branches, post-merge cleanup |
 | — | [`session/session-master.md`](./session/session-master.md) | AI development session logs (naming, purpose) |
 
 ## AI session logs (`docs/session/`)
@@ -33,3 +34,4 @@ Agents should **read recent session files** when continuing work that depends on
 - **Cross-references** at the top of each file (`Read with: ...`).
 - **No prose for prose's sake.** Every paragraph earns its place.
 - **One source of truth per fact.** If schema changes, update `05-data-model.md` and nothing else.
+- **Git:** commit and branch rules live in `11-git-workflow.md`; `07-conventions.md` points there.
