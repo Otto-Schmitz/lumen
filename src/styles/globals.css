@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --color-lumen-bg: oklch(0.99 0.01 100);
+  --color-lumen-surface: oklch(0.98 0.01 100);
+  --color-lumen-border: oklch(0.9 0.01 100);
+  --color-lumen-muted: oklch(0.45 0.02 100);
+  --color-lumen-accent: oklch(0.55 0.18 250);
+}
+
+.dark {
+  --color-lumen-bg: oklch(0.14 0.02 260);
+  --color-lumen-surface: oklch(0.18 0.02 260);
+  --color-lumen-border: oklch(0.28 0.03 260);
+  --color-lumen-muted: oklch(0.65 0.02 260);
+  --color-lumen-accent: oklch(0.72 0.16 250);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  @apply font-sans antialiased text-zinc-900 dark:text-zinc-100;
+  background: var(--color-lumen-bg);
+}

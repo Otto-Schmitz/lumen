@@ -25,6 +25,9 @@ Logs help the next human or agent reconstruct:
 - Open questions and follow-ups
 - References to commits, PRs, or commands when useful
 
+## File defaults
+- **Always** use english
+
 ## Relationship to other docs
 
 - **Product and technical truth** stay in numbered docs (`01`–`10`) and code — session files are **narrative history**, not a second spec.
