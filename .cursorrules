@@ -1,0 +1,47 @@
+# Cursor Rules
+
+This file is auto-loaded by Cursor. It mirrors the most important rules from `AGENTS.md`.
+
+For full context, **read `AGENTS.md` first**, then load files from `docs/` based on the task.
+
+## Project: Lumen
+
+Open-source, local-first knowledge base (Obsidian-like). Linux-first. iOS later.
+
+## Stack
+
+Tauri 2 + Rust (backend) + React + TypeScript (frontend).
+Tantivy for search. SQLite for metadata. CodeMirror 6 for editor. Zustand for state. Tailwind + Radix for UI.
+
+## Hard rules
+
+1. No `localStorage` for vault data — persistence is in Rust.
+2. All Tauri commands return `Result<T, String>`. No panics across FFI.
+3. No direct `invoke()` in components — use `src/lib/tauri.ts` wrappers.
+4. Markdown files on disk are source of truth. SQLite is rebuildable cache.
+5. Maintain Obsidian file-format compatibility (`[[wikilinks]]`, `#tags`, YAML front-matter).
+6. No `any` in TypeScript. Use `unknown` and narrow.
+7. Run `cargo fmt` + `cargo clippy -- -D warnings` for Rust.
+8. Run `pnpm lint` + `pnpm typecheck` for TS.
+9. Register every Tauri command in `src-tauri/src/main.rs` `invoke_handler!`.
+10. iOS work waits until M5 (see `docs/09-roadmap.md`).
+
+## Defaults
+
+- CPU-heavy work goes in Rust, not JS.
+- Components stay under 200 lines; split when they grow.
+- Use Zustand for cross-component state, not prop drilling.
+- New deps require justification (license, size, maintenance).
+- Conventional Commits: `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`.
+
+## Where things go
+
+- React components: `src/components/{area}/`
+- Tauri commands: `src-tauri/src/commands/{area}.rs`
+- Business logic (Rust): `src-tauri/src/core/` or `crates/lumen-core/src/`
+- SQLite queries: `src-tauri/src/db/`
+- Shared types: derive `ts_rs::TS` in Rust → regenerated to `src/types/generated.ts`
+
+## When unsure
+
+Check `docs/10-glossary.md` for terms, `docs/09-roadmap.md` for scope. For handoffs from prior AI work, see `docs/session/session-master.md` and recent files under `docs/session/`. Ask before guessing.
